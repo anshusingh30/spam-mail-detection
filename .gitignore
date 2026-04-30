@@ -1,0 +1,6 @@
+myenv/
+.venv/
+.vscode/
+__pycache__/
+*.pkl
+tempCodeRunnerFile.py
